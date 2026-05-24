@@ -1,0 +1,24 @@
+# Training data and model artifacts
+data/
+checkpoints/
+*.pt
+*.zip
+*.joblib
+
+# C# build output
+mod/obj/
+mod/dist/
+mod/lib/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log

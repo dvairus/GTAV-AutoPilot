@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <!-- SHVDN3 requires .NET Framework 4.8 -->
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>AutoPilot</AssemblyName>
+    <RootNamespace>AutoPilot</RootNamespace>
+    <Nullable>disable</Nullable>
+    <LangVersion>8.0</LangVersion>
+    <!-- Build output goes to dist/ for easy copy to GTA scripts folder -->
+    <OutputPath>dist\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      ScriptHookVDotNet3.dll must be copied into mod\lib\ before building.
+      Get it from the latest SHVDN3 release:
+        https://github.com/scripthookvdotnet/scripthookvdotnet/releases
+      Copy ScriptHookVDotNet3.dll to mod\lib\ScriptHookVDotNet3.dll.
+      Do NOT set Private=True — this DLL lives in the GTA scripts folder, not the output.
+    -->
+    <Reference Include="ScriptHookVDotNet3">
+      <HintPath>lib\ScriptHookVDotNet3.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
